@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home-page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="icon" href="./assets/images/rounded_logo.png">
+</head>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
+    crossorigin="anonymous"></script>
+<script src="services.js" type="text/javascript"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+    crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.19.2/moment.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.19.2/locale/es.js"></script>
+
+
+
+<body onload="loadAttractions(), showUsuario()">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/images/logo_oneLine.png" class="img-top-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link " href="about-us.html">
+                            <i class="bi bi-house-check-fill" style="color:#e6a009"></i>
+                            Historia del parque
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Conoce el parque
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="map-park.html">
+                                    <i class="bi bi-signpost-split-fill" style="color:#e6a009"></i>
+
+                                    Mapa del parque</a></li>
+                            <li><a class="dropdown-item" href="attractions-display.html">
+                                    <i class="bi bi-card-list" style="color:#e6a009"></i>
+
+                                    Lista de atracciones</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="live-park.html">
+                            <i class="bi bi-broadcast" style="color:#e6a009"></i>
+
+                            El parque en directo
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="park-shows.html">
+                            <i class="bi bi-camera-reels-fill" style="color:#e6a009"></i>
+                            Espectáculos</a>
+                    </li>
+                </ul>
+                <div class="div-contains-rrss">
+                    <a href="my-park.html"
+                        style="color:#e6a009; text-decoration: none;padding-right: 5px; border-right:2px solid #e6a009;">Mi
+                        parque</a>
+                    <a href="contact-us.html" class="icon-link"><i class="bi bi-envelope-fill"
+                            style="color:#e6a009"></i></a>
+                    <a href="https://www.instagram.com/" class="icon-link"><i class="bi bi-instagram"
+                            style="color:#e6a009 "></i>
+                    </a>
+                    <a href="https://www.twitter.com/" class="icon-link"><i class="bi bi-twitter-x"
+                            style="color:#e6a009"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="div-contains-background">
+
+
+        <div class="card-group">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        <i class="bi bi-airplane-fill" style="color:#e6a009"></i>
+
+                        Atracciones
+                    </h5>
+                    <img class="card-img-top" src="assets/images/rollercaster-image.jpg" alt="Card image cap">
+                    <p class="card-text">Accede rápidamente a toda la información de tu atracción favorita con el
+                        siguienet botón!</p>
+
+                    <div class="card-footer">
+                        <div class="row">
+                            <div class="col-8">
+                                <select class="form-select" aria-label="Default select example"
+                                    id="dropdown-select-attraction-info">
+                                    <option selected>Seleccionar atracción</option>
+                                </select>
+                            </div>
+                            <div class="col-4">
+                                <button class="btn btn-primary" onclick="onClickInfoAttraction()" id="button-show-info-attraction">Ver info</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        <i class="bi bi-hourglass-split" style="color:#e6a009"></i>
+
+                        Tiempo de espera
+                    </h5>
+                    <img class="card-img-top" src="assets/images/rollercoaster2-image.jpg" alt="Card image cap">
+                    <p class="card-text">Consulta el tiempo de espera de cada atracción en tiempo real. ¡No hagas
+                        colas innecesarias! </p>
+                    <div class="card-footer">
+                        <div class="row">
+                            <div class="col-8">
+                                <select class="form-select" aria-label="Default select example"
+                                    id="dropdown-select-attraction-time">
+                                    <option selected>Seleccionar atracción</option>
+                                </select>
+                            </div>
+                            <div class="col-4">
+                                <button class="btn btn-primary" onclick="onClickWaitingTime()" id="button-show-waiting-attraction">Consultar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        <i class="bi bi-calendar-event" style="color:#e6a009"></i>
+                        Espectáculos de hoy
+                    </h5>
+                    <img class="card-img-top" src="assets/images/stunt-image.jpg" alt="Card image cap">
+                    <p class="card-text">Descubre nuestra oferta de espectáculos en directo que hemos preparado
+                        para
+                        el día de hoy.</p>
+
+                    <div class="card-footer">
+                        <button type="button" class="btn btn-primary" data-bs-container="body" data-bs-toggle="popover"
+                            data-bs-placement="top" data-bs-content="Top popover" onclick="onClickTodaysShows()">Ver
+                            espectáculos de hoy</button>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+         <!-- MODAL PARA MOSTRAR TIEMPO DE ESPERA -->
+        <div class="modal" tabindex="-1" role="dialog" id="modal-showWaitingTime">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title"></h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <p></p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--  MODAL PARA MOSTRAR INFO DE UNA ATRACCIÓN -->
+        <div class="modal" tabindex="-1" role="dialog" id="modal-showAttractionInfo">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="attraction-name"></h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <img id="attraction-image" src="" class="img-attraction-index" />
+                        <hr>
+                        <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="25"
+                            aria-valuemin="0" aria-valuemax="100" style="height: 24px;">
+                            <div class="progress-bar bg-success" style="width: 50%; font-weight: bold;"
+                                id="display-intensity"></div>
+                        </div>
+                        <hr>
+                        <h6>Estado: <span class="badge" id="badge-attraction-status"></span></h6>
+                        <h6>Rango de altura permitida: <span id="display-height" style="font-weight: 200;"></span></h6>
+                        <h6>¿Tiene acceso express? <span id="display-express" style="font-weight: 200;"></span></h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <!-- MODAL PARA ESPECTÁCULOS DE HOY -->
+        <div class="modal" tabindex="-1" role="dialog" id="modal-showTodaysShows">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="todays-date"> </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <h6>Hoy tenemos...</h6>
+                        <ul id="list-today-shows">
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+</body>
+<footer>
+    FTI-World 2024 &copy
+    <div class="spacer"></div>
+    Álvaro Gobernado Garrido
+</footer>
+
+</html>

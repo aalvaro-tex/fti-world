@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>park-shows</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.0/sweetalert.min.js">
+  </script>
+</head>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+<script src="./services.js" type="text/javascript"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+  crossorigin="anonymous"></script>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/images/logo_oneLine.png" class="img-top-logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+        aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav">
+          <a class="nav-link " href="about-us.html">
+            <i class="bi bi-house-check-fill" style="color:#e6a009"></i>
+            Historia del parque
+          </a>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Conoce el parque
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="map-park.html">
+                  <i class="bi bi-signpost-split-fill" style="color:#e6a009"></i>
+
+                  Mapa del parque</a></li>
+              <li><a class="dropdown-item" href="attractions-display.html">
+                  <i class="bi bi-card-list" style="color:#e6a009"></i>
+
+                  Lista de atracciones</a></li>
+            </ul>
+          </li>
+          <a class="nav-link" href="live-park.html">
+            <i class="bi bi-broadcast" style="color:#e6a009"></i>
+
+            El parque en directo
+          </a>
+          <a class="nav-link active" href="park-shows.html">
+            <i class="bi bi-camera-reels-fill" style="color:#e6a009"></i>
+            Espectáculos</a>
+        </div>
+
+      </div>
+      <div class="div-contains-rrss">
+        <a href="my-park.html"
+          style="color:#e6a009; text-decoration: none;padding-right: 5px; border-right:2px solid #e6a009;">Mi parque</a>
+        <a href="contact-us.html" class="icon-link"><i class="bi bi-envelope-fill" style="color:#e6a009"></i></a>
+        <a href="https://www.instagram.com/" class="icon-link"><i class="bi bi-instagram" style="color:#e6a009 "></i>
+        </a>
+        <a href="https://www.twitter.com/" class="icon-link"><i class="bi bi-twitter-x" style="color:#e6a009"></i>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+
+  <div class="div-contains-background">
+    <div class="div-contains-shows">
+      <img src="assets/images/logo_ftiShows_sinFondo.png" class="img-shows">
+      <p class="p-about-us" style="font-weight: bold;"> En FTI-World tenemos una gran selección de espectáculos
+        cuidadosamente diseñados para el espectador. </p>
+      <div class="accordion accordion-flush" id="accordionFlushExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+              FTILand Parade
+            </button>
+          </h2>
+          <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body">
+              <div class="div-contains-show-info">
+                <img src="assets/images/fti-parade.jpg" class="img-show-info">
+                <img src="assets/images/fti-parade2.jpg" class="img-show-info">
+                <p>El espectáculo de <strong> FTILand Parade </strong> es un desfile que recorre todo el parque. En él,
+                  los personajes más queridos de FTI-World se pasean por las calles del parque para saludar a los
+                  visitantes. ¡No te lo pierdas! Comienza y termina en la Plaza Mayor, y dura aproximadamente dos horas.
+                  Al llegar de vuelta, hay un espectáculo musical en directo. Apto para todos los públicos.
+                  <br><br>
+                  Lugar: <span class="badge text-bg-secondary">Plaza Mayor</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+              Al abordaje
+            </button>
+          </h2>
+          <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body">
+              <img src="assets/images/al-abordaje.jpg" class="img-show-info">
+              <img src="assets/images/al-abordaje2.jpg" class="img-show-info">
+              <p>El espectáculo <strong> Al abordaje </strong> es un show de piratas que se celebra en el lago del
+                parque. En él, los piratas de FTI-World se enfrentan en una batalla naval. Apto para todos los públicos.
+                <br><br>
+                Lugar: <span class="badge text-bg-secondary">Teritorio Pirata</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+              4D Cinema
+            </button>
+          </h2>
+          <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body">
+              <img src="assets/images/4d_cinema_1.jpg" class="img-show-info">
+              <img src="assets/images/4d_cinema_2.jpg" class="img-show-info">
+              <p>El espectáculo <strong> 4D Cinema </strong> es un cine en 4D que se encuentra en la Plaza Mayor. En él,
+                se proyectan películas de animación en 4D. Apto para todos los públicos. 
+                <br><br>
+                Lugar: <span class="badge text-bg-secondary">Plaza Mayor</span>
+              </p>
+           
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+              Mad Cowboys
+            </button>
+          </h2>
+          <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body">
+
+              <img src="assets/images/mad_cowboys_1.jpg" class="img-show-info">
+              <img src="assets/images/mad_cowboys_2.jpg" class="img-show-info">
+              <p>El espectáculo <strong> Mad Cowboys </strong> es una representación de un duelo de vaqueros en el lejano oeste. Podrás ver de cerca cómo se enfrentan en un duelo a muerte. No recomendado para menores de 7 años.
+
+                <br><br>
+                Lugar: <span class="badge text-bg-secondary">The Far West</span>
+               </p>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#flush-collapseFive" aria-expanded="false" aria-controls="flush-collapseFive">
+              Laser Showdown
+            </button>
+          </h2>
+          <div id="flush-collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body">
+              <img src="assets/images/laser-showdown-1.jpg" class="img-show-info">
+              <img src="assets/images/laser-showdown-2.jpg" class="img-show-info">
+              <p>El espectáculo <strong> Laser Showdown </strong> es un espectáculo de luces y láser que se celebra en la Calle Futura. En él, podrás ver cómo se enfrentan dos bandos en una batalla de láser. Con animación y música en directo. Apto para todos los públicos.
+                <br><br>
+                Lugar: <span class="badge text-bg-secondary">Calle Futura</span>
+               </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+<footer>
+  FTI-World 2024 &copy
+  <div class="spacer"></div>
+  Álvaro Gobernado Garrido
+</footer>
+</html>

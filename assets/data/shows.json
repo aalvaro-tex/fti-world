@@ -1,0 +1,16 @@
+{
+    "date":"2024-04-29",
+    "shows":[
+        {"PLA":
+        [
+            {"name":"FTILand Parade",
+            "hours":["17:30","19:00"]}],
+        "TFW":[],
+        "PIR":[
+            {"name":"Al abordaje",
+            "hours":["20:00"]}],
+        "CCL":[],
+        "FUT":[]
+        }
+    ]
+}

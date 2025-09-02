@@ -1,0 +1,393 @@
+body,
+html {
+    height: 100%;
+    
+}
+
+body::-webkit-scrollbar{
+    display: none;
+}
+
+header{
+    width: 100%;
+    position:fixed;
+    
+}
+
+.btn-primary{
+    background-color: #e6a009;
+    border-color: #000000;
+    border-width: 1px;
+}
+
+.div-contains-background {
+    display: flex;
+    background-position-x: center;
+    background-image: url(./assets/images/background_with_logo_faded.png);
+    background-repeat: repeat;
+    background-size: cover;
+    padding: 30px;
+    align-items: center;
+    flex-direction: column;
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    width: 100%;
+    display: flex;
+}
+
+.navbar-nav {
+    --bs-nav-link-color: rgb(71, 71, 71);
+    --bs-navbar-active-color: black;
+}
+
+.nav-tabs .nav-item .nav-link.active {
+    color: black;
+    border-bottom: 4px solid #e6a009
+   }
+
+   .nav-tabs .nav-item .nav-link{
+    color: rgb(71, 71, 71);
+
+   }
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-content: space-between;
+    margin: 5px;
+}
+
+.img-top-logo {
+    height: 40px;
+}
+
+.img-rrss {
+    height: 20px;
+}
+
+.nav {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.div-shows-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.div-contains-area-image {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.div-contains-area-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: top;
+    margin: 10px;
+    padding: 5px;
+    width: 30%;
+    border-radius: 5px;
+}
+
+.img-area {
+    margin: 10px;
+    align-self: auto;
+    border-radius: 5px;
+    height: 400px;
+}
+
+.img-attraction-index {
+    width: 100%;
+}
+
+.list-group {
+    width: 100%;
+}
+
+
+.div-contains-parkInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: justify;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+.img-attraction {
+    width: 500px;
+}
+
+.accordion-body {
+    display: flex;
+    flex-direction: row;
+}
+
+.div-contains-filters {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+
+}
+
+.div-filter-type {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+}
+
+.div-filter-area {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+
+}
+
+.div-filter-express {
+    margin-bottom: 80px;
+}
+
+.div-apply-filters {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: space-between;
+    margin-left: 20px;
+}
+
+.spacer {
+    flex-grow: 1;
+}
+
+/* The sidebar menu */
+.sidenav {
+    height: 100%;
+    width: 260px;
+    /* Set the width of the sidebar */
+    position: fixed;
+
+    padding-top: 10px;
+    /* top: 0; /* Stay at the top */
+    /* left: 0;*/
+    background-color: rgba(255, 255, 255, 0.4);
+    /* Black */
+    overflow-x: hidden;
+    /* Disable horizontal scroll */
+}
+
+.icon-link {
+    color: rgb(71,71,71);
+    margin-left: 5px;
+}
+
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    text-align: center;
+    display:flex; flex-direction: row;
+    padding-left: 10px;
+    padding-right: 10px;
+    color:rgb(71, 71, 71);
+  }
+
+  .div-contains-shows{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: left;
+    width: 100%;
+  }
+
+  .img-shows{
+    width:60%;
+    align-self: center;
+  }
+.img-show-info{
+    display: flex;
+    width:200px;
+    height: 200px;
+    margin-right: 10px;
+}
+  .div-contains-show-info{
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+     width: 100%; 
+  
+  }
+
+  .div-contains-live-info{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .div-contains-live-attractions{
+    display: flex;
+    flex-direction: column;
+   width:45%;
+    margin-right:20px;
+  }
+
+  .div-contains-live-shows{
+    display: flex;
+    flex-direction: column;
+    width:45%;
+  }
+
+.div-contains-favSelect{
+    display: flex;
+   width: 100%;
+
+}
+
+/*  COPIADO DE https://cssloaders.github.io/ */
+.loader-cloud {
+    width: 175px;
+    height: 80px;
+    display: block;
+    margin: auto;
+    background-image: radial-gradient(circle 25px at 25px 25px, #FFF 100%, transparent 0), radial-gradient(circle 50px at 50px 50px, #FFF 100%, transparent 0), radial-gradient(circle 25px at 25px 25px, #FFF 100%, transparent 0), linear-gradient(#FFF 50px, transparent 0);
+    background-size: 50px 50px, 100px 76px, 50px 50px, 120px 40px;
+    background-position: 0px 30px, 37px 0px, 122px 30px, 25px 40px;
+    background-repeat: no-repeat;
+    position: relative;
+    box-sizing: border-box;
+  }
+  .loader-cloud::after {
+    content: '';  
+    left: 50%;
+    bottom: 0;
+    transform: translate(-50%, 0);
+    position: absolute;
+    border: 15px solid transparent;
+    border-top-color: #e6a009;
+    box-sizing: border-box;
+    animation: fadePush 1s linear infinite;
+  }
+  .loader-cloud::before {
+    content: '';  
+    left: 50%;
+    bottom: 30px;
+    transform: translate(-50%, 0);
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #e6a009;
+    box-sizing: border-box;
+    animation: fadePush 1s linear infinite;
+  }
+
+  .div-contains-dropdowns{
+    display: flex;
+    flex-direction: row;
+    width:100%;
+    justify-content: center;
+    padding:5px;
+    margin-bottom: 20px;
+  }
+
+  .form-select{
+    border-radius: 50px; 
+    margin-right: 20px;
+    width: max-content;
+    height: max-content;
+    padding-left: 1em;
+  }
+
+
+  @keyframes fadePush {
+    0% {
+      transform: translate(-50%, -15px);
+      opacity: 0;
+    }
+    50% {
+      transform: translate(-50%, 0px);
+      opacity: 1;
+    }
+    100% {
+      transform: translate(-50%, 15px);
+      opacity: 0;
+    }
+  }
+
+
+/* On smaller screens, where height is less than 450px, change the style of the sidebar (less padding and a smaller font size) */
+@media screen and (max-height: 450px) {
+    .sidenav {
+        padding-top: 15px;
+    }
+
+  
+
+
+    .sidenav a {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 1090px) {
+
+    .div-contains-area-image {
+        width: 100%
+    }
+
+    .div-contains-area-info {
+        width: 100%;
+        ;
+    }
+
+    .card-group{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    
+    }
+
+}
+
+@media screen and (max-width: 732px) {
+  
+    .img-area {
+        height: 200px;
+    }
+
+    .div-contains-live-info{
+        flex-direction: column;
+        width:100%;
+      }
+
+      .div-contains-live-shows{
+        margin-top:10px;
+        width:100%;
+      }
+      .div-contains-live-attractions{
+        width:100%;
+      }
+
+      #span-nombre, #span-correo{
+        display: none;
+      }
+  
+      #button-show-waiting-attraction,#button-show-info-attraction{
+        font-size: 14px;
+      }
+
+      #dropdown-select-attraction-time, #dropdown-select-attraction-info{
+        width:150px;
+      }
+
+
+  
+  
+}

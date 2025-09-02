@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<parque_tematico>
+   <departamento_mantenimiento>
+      <empleado>
+         <UID>0001</UID>
+         <tipo_empleado>responsable de area</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>0002</UID>
+         <tipo_empleado>responsable de area</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>0003</UID>
+         <tipo_empleado>responsable de area</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>0004</UID>
+         <tipo_empleado>responsable de area</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>0005</UID>
+         <tipo_empleado>responsable de area</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>1001</UID>
+         <tipo_empleado>tecnico</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>1002</UID>
+         <tipo_empleado>tecnico</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>1003</UID>
+         <tipo_empleado>tecnico</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>1004</UID>
+         <tipo_empleado>tecnico</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>1005</UID>
+         <tipo_empleado>tecnico</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>1006</UID>
+         <tipo_empleado>tecnico</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>1007</UID>
+         <tipo_empleado>tecnico</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>1008</UID>
+         <tipo_empleado>tecnico</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>1009</UID>
+         <tipo_empleado>tecnico</tipo_empleado>
+      </empleado>
+      <empleado>
+         <UID>1010</UID>
+         <tipo_empleado>tecnico</tipo_empleado>
+      </empleado>
+   </departamento_mantenimiento>
+   <areas>
+      <area_tematica>
+         <nombre>Plaza Mayor</nombre>
+         <decoracion>Estilo ciudad, una plaza central con tiendas de recuerdos alrededor.</decoracion>
+         <!-- AÑADO EL PREFIJO POR CLARIDAD -->
+         <prefijo>PLA</prefijo>
+         <!-- CARRUSEL -->
+         <atraccion>
+            <ID>PLA-01</ID>
+            <nombre_comercial>Carrusel</nombre_comercial>
+            <estado_actividad>Operativa</estado_actividad>
+            <altura_min>0.80</altura_min>
+            <!-- no tiene altura maxima -->
+            <altura_max>3.00</altura_max>
+            <tipo_atracción>atracción infantil</tipo_atracción>
+            <nivel_intensidad>Suave</nivel_intensidad>
+            <acceso_express>No</acceso_express>
+            <ultima_revision>2023-02-20</ultima_revision>
+            <clave_mantenimiento>8076654849</clave_mantenimiento>
+         </atraccion>
+         <!-- MOTOSPEED -->
+         <atraccion>
+            <ID>PLA-02</ID>
+            <nombre_comercial>Motospeed</nombre_comercial>
+            <estado_actividad>Operativa</estado_actividad>
+            <altura_min>1.20</altura_min>
+            <altura_max>1.95</altura_max>
+            <tipo_atracción>montaña rusa</tipo_atracción>
+            <nivel_intensidad>Moderado</nivel_intensidad>
+            <acceso_express>Sí</acceso_express>
+            <ultima_revision>2023-11-01</ultima_revision>
+            <clave_mantenimiento>8076654850</clave_mantenimiento>
+         </atraccion>
+         <!-- CAÍDA LIBRE -->
+         <atraccion>
+            <ID>PLA-03</ID>
+            <nombre_comercial>Caída libre</nombre_comercial>
+            <estado_actividad>Operativa</estado_actividad>
+            <altura_min>1.40</altura_min>
+            <altura_max>1.95</altura_max>
+            <!-- no tiene tipo_atracción de atracción -->
+            <tipo_atracción>sin especificar</tipo_atracción>
+            <nivel_intensidad>Intenso</nivel_intensidad>
+            <acceso_express>Sí</acceso_express>
+            <ultima_revision>2024-01-02</ultima_revision>
+            <clave_mantenimiento>8076654851</clave_mantenimiento>
+         </atraccion>
+      </area_tematica>
+      <area_tematica>
+         <nombre>The Far West</nombre>
+         <decoracion>Casas de madera estilo 'lejano oeste'. Vegetación escasa (cáctus) y suelo de tierra.</decoracion>
+         <prefijo>TFW</prefijo>
+         <!-- SALOON -->
+         <atraccion>
+            <ID>TFW-01</ID>
+            <nombre_comercial>Saloon</nombre_comercial>
+            <estado_actividad>Operativa</estado_actividad>
+            <!-- no tiene altura maxima -->
+            <altura_min>1.30</altura_min>
+            <altura_max>3.00</altura_max>
+            <tipo_atracción>atracción giratoria</tipo_atracción>
+            <nivel_intensidad>Moderado</nivel_intensidad>
+            <acceso_express>Sí</acceso_express>
+            <ultima_revision>2021-01-01</ultima_revision>
+            <clave_mantenimiento>8470874849</clave_mantenimiento>
+         </atraccion>
+         <!-- IRON COWBOY -->
+         <atraccion>
+            <ID>TFW-02</ID>
+            <nombre_comercial>Iron Cowboy</nombre_comercial>
+            <estado_actividad>En obras</estado_actividad>
+            <altura_min>1.20</altura_min>
+            <altura_max>1.90</altura_max>
+            <tipo_atracción>montaña rusa</tipo_atracción>
+            <nivel_intensidad>Intenso</nivel_intensidad>
+            <acceso_express>Sí</acceso_express>
+            <!-- no tiene fecha de ultima revisión -->
+            <ultima_revision>2020-01-01</ultima_revision>
+            <clave_mantenimiento>8470874850</clave_mantenimiento>
+         </atraccion>
+         <!-- RÁPIDOS DE RÍO GRANDE -->
+         <atraccion>
+            <ID>TFW-03</ID>
+            <nombre_comercial>Rápidos de Río Grande</nombre_comercial>
+            <estado_actividad>Operativa</estado_actividad>
+            <altura_min>1.00</altura_min>
+            <!-- no tiene altura maxima -->
+            <altura_max>3.00</altura_max>
+            <tipo_atracción>atracción acuática</tipo_atracción>
+            <nivel_intensidad>Moderado</nivel_intensidad>
+            <acceso_express>Sí</acceso_express>
+            <ultima_revision>2024-01-02</ultima_revision>
+            <clave_mantenimiento>8470874851</clave_mantenimiento>
+         </atraccion>
+      </area_tematica>
+      <area_tematica>
+         <nombre>Territorio Pirata</nombre>
+         <decoracion>Un gran lago, una cueva escondiendo las tiendas. Un gran barco sobre el lago.</decoracion>
+         <prefijo>PIR</prefijo>
+         <atraccion>
+            <ID>PIR-01</ID>
+            <nombre_comercial>Barco Pirata</nombre_comercial>
+            <estado_actividad>Cerrada</estado_actividad>
+            <altura_min>1.20</altura_min>
+            <!-- no tiene altura maxima -->
+            <altura_max>3.00</altura_max>
+            <!-- no tiene tipo_atracción de atracción -->
+            <tipo_atracción>sin especificar</tipo_atracción>
+            <nivel_intensidad>Moderado</nivel_intensidad>
+            <acceso_express>No</acceso_express>
+            <!-- no tiene fecha de ultima revisión -->
+            <ultima_revision>2020-01-01</ultima_revision>
+            <clave_mantenimiento>8073824849</clave_mantenimiento>
+         </atraccion>
+         <atraccion>
+            <ID>PIR-02</ID>
+            <nombre_comercial>Minibarco</nombre_comercial>
+            <estado_actividad>Operativa</estado_actividad>
+            <!-- no tiene altura mínima -->
+            <altura_min>0.80</altura_min>
+            <altura_max>1.20</altura_max>
+            <!-- no tiene tipo_atracción de atracción -->
+            <tipo_atracción>sin especificar</tipo_atracción>
+            <nivel_intensidad>Suave</nivel_intensidad>
+            <acceso_express>No</acceso_express>
+            <ultima_revision>2024-02-03</ultima_revision>
+            <clave_mantenimiento>8073824850</clave_mantenimiento>
+         </atraccion>
+         <atraccion>
+            <ID>PIR-03</ID>
+            <nombre_comercial>El Kraken</nombre_comercial>
+            <estado_actividad>Cerrada</estado_actividad>
+            <altura_min>1.40</altura_min>
+            <!-- no tiene altura maxima -->
+            <altura_max>3.00</altura_max>
+            <tipo_atracción>atracción giratoria</tipo_atracción>
+            <nivel_intensidad>Intenso</nivel_intensidad>
+            <acceso_express>Sí</acceso_express>
+            <ultima_revision>2023-08-04</ultima_revision>
+            <clave_mantenimiento>8073824851</clave_mantenimiento>
+         </atraccion>
+         <atraccion>
+            <ID>PIR-04</ID>
+            <nombre_comercial>Siete Mares</nombre_comercial>
+            <estado_actividad>Operativa</estado_actividad>
+            <altura_min>1.40</altura_min>
+            <!-- no tiene altura maxima -->
+            <altura_max>3.00</altura_max>
+            <tipo_atracción>montaña rusa</tipo_atracción>
+            <nivel_intensidad>Intenso</nivel_intensidad>
+            <acceso_express>Sí</acceso_express>
+            <ultima_revision>2023-12-02</ultima_revision>
+            <clave_mantenimiento>8073824852</clave_mantenimiento>
+         </atraccion>
+      </area_tematica>
+      <area_tematica>
+         <nombre>Cool Children Land</nombre>
+         <decoracion>Colores vivos, formas grandes y sencillas. Un gran arbol en el centro rodeado de dibujos animados.</decoracion>
+         <prefijo>CCL</prefijo>
+         <atraccion>
+            <ID>CCL-01</ID>
+            <nombre_comercial>Pequecoaster</nombre_comercial>
+            <estado_actividad>Operativa</estado_actividad>
+            <altura_min>0.80</altura_min>
+            <!-- no tiene altura maxima -->
+            <altura_max>3.00</altura_max>
+            <tipo_atracción>montaña rusa</tipo_atracción>
+            <nivel_intensidad>Suave</nivel_intensidad>
+            <acceso_express>Sí</acceso_express>
+            <ultima_revision>2023-12-02</ultima_revision>
+            <clave_mantenimiento>6767764849</clave_mantenimiento>
+         </atraccion>
+      </area_tematica>
+      <area_tematica>
+         <nombre>Calle Futura</nombre>
+         <decoracion>Edificios altos llenos de luces. Robots por las aceras y drones por el cielo.</decoracion>
+         <prefijo>FUT</prefijo>
+         <atraccion>
+            <ID>FUT-01</ID>
+            <nombre_comercial>Nave Alocada</nombre_comercial>
+            <estado_actividad>Operativa</estado_actividad>
+            <altura_min>1.00</altura_min>
+            <!-- no tiene altura maxima -->
+            <altura_max>3.00</altura_max>
+            <tipo_atracción>atracción giratoria</tipo_atracción>
+            <nivel_intensidad>Moderado</nivel_intensidad>
+            <acceso_express>No</acceso_express>
+            <ultima_revision>2023-08-04</ultima_revision>
+            <clave_mantenimiento>7085844849</clave_mantenimiento>
+         </atraccion>
+         <atraccion>
+            <ID>FUT-02</ID>
+            <nombre_comercial>AquaUFO</nombre_comercial>
+            <estado_actividad>Operativa</estado_actividad>
+            <altura_min>1.00</altura_min>
+            <altura_max>1.90</altura_max>
+            <tipo_atracción>atracción acuática</tipo_atracción>
+            <nivel_intensidad>Moderado</nivel_intensidad>
+            <acceso_express>Sí</acceso_express>
+            <ultima_revision>2019-11-01</ultima_revision>
+            <clave_mantenimiento>7085844850</clave_mantenimiento>
+         </atraccion>
+      </area_tematica>
+   </areas>
+</parque_tematico>
